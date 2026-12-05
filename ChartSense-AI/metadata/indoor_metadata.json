@@ -1,0 +1,82 @@
+[
+    {
+        "name": "bedroom_1",
+        "objects": [
+            "Bed",
+            "Lamp",
+            "Window"
+        ]
+    },
+    {
+        "name": "bedroom_2",
+        "objects": [
+            "Bed",
+            "Table",
+            "Chair"
+        ]
+    },
+    {
+        "name": "bedroom_3",
+        "objects": [
+            "Bed",
+            "Cupboard",
+            "Lamp"
+        ]
+    },
+    {
+        "name": "kitchen_1",
+        "objects": [
+            "Refrigerator",
+            "Table",
+            "Chair"
+        ]
+    },
+    {
+        "name": "kitchen_2",
+        "objects": [
+            "Stove",
+            "Sink",
+            "Refrigerator"
+        ]
+    },
+    {
+        "name": "kitchen_3",
+        "objects": [
+            "Table",
+            "Chair",
+            "Window"
+        ]
+    },
+    {
+        "name": "livingroom_1",
+        "objects": [
+            "Sofa",
+            "TV",
+            "Table"
+        ]
+    },
+    {
+        "name": "livingroom_2",
+        "objects": [
+            "Sofa",
+            "Lamp",
+            "Window"
+        ]
+    },
+    {
+        "name": "livingroom_3",
+        "objects": [
+            "TV",
+            "Chair",
+            "Table"
+        ]
+    },
+    {
+        "name": "livingroom_4",
+        "objects": [
+            "Sofa",
+            "TV",
+            "Lamp"
+        ]
+    }
+]

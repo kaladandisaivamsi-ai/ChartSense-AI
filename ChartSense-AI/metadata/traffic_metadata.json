@@ -1,0 +1,62 @@
+[
+    {
+        "name": "traffic_1",
+        "light": "Red",
+        "cars": 2,
+        "pedestrians": 1
+    },
+    {
+        "name": "traffic_2",
+        "light": "Green",
+        "cars": 3,
+        "pedestrians": 2
+    },
+    {
+        "name": "traffic_3",
+        "light": "Yellow",
+        "cars": 1,
+        "pedestrians": 3
+    },
+    {
+        "name": "traffic_4",
+        "light": "Red",
+        "cars": 4,
+        "pedestrians": 2
+    },
+    {
+        "name": "traffic_5",
+        "light": "Green",
+        "cars": 2,
+        "pedestrians": 3
+    },
+    {
+        "name": "traffic_6",
+        "light": "Yellow",
+        "cars": 3,
+        "pedestrians": 1
+    },
+    {
+        "name": "traffic_7",
+        "light": "Red",
+        "cars": 1,
+        "pedestrians": 2
+    },
+    {
+        "name": "traffic_8",
+        "light": "Green",
+        "cars": 4,
+        "pedestrians": 1
+    },
+    {
+        "name": "traffic_9",
+        "light": "Yellow",
+        "cars": 2,
+        "pedestrians": 2
+    },
+    {
+        "name": "traffic_10",
+        "light": "Red",
+        "cars": 3,
+        "pedestrians": 3
+    }
+]
