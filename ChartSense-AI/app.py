@@ -9,7 +9,7 @@ import pandas as pd
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-
+os.chdir(Path(__file__).resolve().parent)
 
 # Load API key
 load_dotenv()
